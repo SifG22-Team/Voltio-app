@@ -1,0 +1,11 @@
+Voltio
+© 2026 SifG22 · www.sifg.net
+
+Voltio se puede descargar y usar gratis, para estudiar, enseñar o trabajar. Lo que hagas con
+él (esquemas, imágenes, informes) es tuyo. El código del programa no es público.
+
+El programa se ofrece tal cual, sin garantía. Es un simulador lógico: antes de montar un
+circuito del que dependa algo importante, compruébalo con las hojas de datos.
+
+Las bibliotecas de código abierto que lleva dentro conservan sus propias licencias: están en
+LICENCIAS-DE-TERCEROS.txt.

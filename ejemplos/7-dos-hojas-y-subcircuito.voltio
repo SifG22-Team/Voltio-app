@@ -1,0 +1,644 @@
+{
+  "formato": "voltio",
+  "version": 1,
+  "esquema": {
+    "title": "",
+    "components": [
+      {
+        "id": 1,
+        "device": "TEXT",
+        "pos": {
+          "x": 14,
+          "y": 12
+        },
+        "rot": 0,
+        "mirror": false,
+        "reference": "",
+        "unit": 0,
+        "label": "Sumador completo con dos semisumadores (el bloque HA, usado dos veces).",
+        "state": false,
+        "period": 1.0
+      },
+      {
+        "id": 2,
+        "device": "TEXT",
+        "pos": {
+          "x": 14,
+          "y": 14
+        },
+        "rot": 0,
+        "mirror": false,
+        "reference": "",
+        "unit": 0,
+        "label": "Doble clic en un bloque para ver lo que lleva dentro · la Hoja 2 sigue el cálculo.",
+        "state": false,
+        "period": 1.0
+      },
+      {
+        "id": 3,
+        "device": "LOGICSTATE",
+        "pos": {
+          "x": 18,
+          "y": 24
+        },
+        "rot": 0,
+        "mirror": false,
+        "reference": "",
+        "unit": 0,
+        "label": "A",
+        "state": false,
+        "period": 1.0
+      },
+      {
+        "id": 4,
+        "device": "LOGICSTATE",
+        "pos": {
+          "x": 18,
+          "y": 30
+        },
+        "rot": 0,
+        "mirror": false,
+        "reference": "",
+        "unit": 0,
+        "label": "B",
+        "state": false,
+        "period": 1.0
+      },
+      {
+        "id": 5,
+        "device": "SUB:HA",
+        "pos": {
+          "x": 34,
+          "y": 25
+        },
+        "rot": 0,
+        "mirror": false,
+        "reference": "X1",
+        "unit": 0,
+        "label": "",
+        "state": false,
+        "period": 1.0
+      },
+      {
+        "id": 8,
+        "device": "OUTPUT",
+        "pos": {
+          "x": 62,
+          "y": 22
+        },
+        "rot": 0,
+        "mirror": true,
+        "reference": "",
+        "unit": 0,
+        "label": "PARCIAL",
+        "state": false,
+        "period": 1.0
+      },
+      {
+        "id": 10,
+        "device": "OUTPUT",
+        "pos": {
+          "x": 62,
+          "y": 32
+        },
+        "rot": 0,
+        "mirror": true,
+        "reference": "",
+        "unit": 0,
+        "label": "C1",
+        "state": false,
+        "period": 1.0
+      }
+    ],
+    "wires": [
+      {
+        "id": 6,
+        "pts": [
+          {
+            "x": 23,
+            "y": 25
+          },
+          {
+            "x": 28,
+            "y": 25
+          },
+          {
+            "x": 28,
+            "y": 26
+          },
+          {
+            "x": 34,
+            "y": 26
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "pts": [
+          {
+            "x": 23,
+            "y": 31
+          },
+          {
+            "x": 28,
+            "y": 31
+          },
+          {
+            "x": 28,
+            "y": 27
+          },
+          {
+            "x": 34,
+            "y": 27
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "pts": [
+          {
+            "x": 44,
+            "y": 26
+          },
+          {
+            "x": 54,
+            "y": 26
+          },
+          {
+            "x": 54,
+            "y": 22
+          },
+          {
+            "x": 59,
+            "y": 22
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "pts": [
+          {
+            "x": 44,
+            "y": 27
+          },
+          {
+            "x": 54,
+            "y": 27
+          },
+          {
+            "x": 54,
+            "y": 32
+          },
+          {
+            "x": 59,
+            "y": 32
+          }
+        ]
+      }
+    ],
+    "junctions": [],
+    "pages": [
+      {
+        "name": "Hoja 2",
+        "components": [
+          {
+            "id": 1001,
+            "device": "TEXT",
+            "pos": {
+              "x": 14,
+              "y": 12
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "",
+            "unit": 0,
+            "label": "PARCIAL y C1 llegan de la Hoja 1: los terminales con el mismo nombre están unidos.",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 1002,
+            "device": "TEXT",
+            "pos": {
+              "x": 14,
+              "y": 14
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "",
+            "unit": 0,
+            "label": "SUMA = A + B + CIN, con el acarreo en COUT.",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 1003,
+            "device": "INPUT",
+            "pos": {
+              "x": 18,
+              "y": 25
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "",
+            "unit": 0,
+            "label": "PARCIAL",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 1004,
+            "device": "LOGICSTATE",
+            "pos": {
+              "x": 16,
+              "y": 30
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "",
+            "unit": 0,
+            "label": "CIN",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 1005,
+            "device": "SUB:HA",
+            "pos": {
+              "x": 34,
+              "y": 25
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "X2",
+            "unit": 0,
+            "label": "",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 1006,
+            "device": "INPUT",
+            "pos": {
+              "x": 44,
+              "y": 41
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "",
+            "unit": 0,
+            "label": "C1",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 1007,
+            "device": "7432.IEC",
+            "pos": {
+              "x": 62,
+              "y": 38
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "U1:A",
+            "unit": 0,
+            "label": "",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 1008,
+            "device": "LOGICPROBE (BIG)",
+            "pos": {
+              "x": 80,
+              "y": 25
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "",
+            "unit": 0,
+            "label": "SUMA",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 1009,
+            "device": "LOGICPROBE (BIG)",
+            "pos": {
+              "x": 80,
+              "y": 39
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "",
+            "unit": 0,
+            "label": "COUT",
+            "state": false,
+            "period": 1.0
+          }
+        ],
+        "wires": [
+          {
+            "id": 1010,
+            "pts": [
+              {
+                "x": 21,
+                "y": 25
+              },
+              {
+                "x": 26,
+                "y": 25
+              },
+              {
+                "x": 26,
+                "y": 26
+              },
+              {
+                "x": 34,
+                "y": 26
+              }
+            ]
+          },
+          {
+            "id": 1011,
+            "pts": [
+              {
+                "x": 21,
+                "y": 31
+              },
+              {
+                "x": 26,
+                "y": 31
+              },
+              {
+                "x": 26,
+                "y": 27
+              },
+              {
+                "x": 34,
+                "y": 27
+              }
+            ]
+          },
+          {
+            "id": 1012,
+            "pts": [
+              {
+                "x": 44,
+                "y": 26
+              },
+              {
+                "x": 80,
+                "y": 26
+              }
+            ]
+          },
+          {
+            "id": 1013,
+            "pts": [
+              {
+                "x": 44,
+                "y": 27
+              },
+              {
+                "x": 56,
+                "y": 27
+              },
+              {
+                "x": 56,
+                "y": 39
+              },
+              {
+                "x": 62,
+                "y": 39
+              }
+            ]
+          },
+          {
+            "id": 1014,
+            "pts": [
+              {
+                "x": 47,
+                "y": 41
+              },
+              {
+                "x": 62,
+                "y": 41
+              }
+            ]
+          },
+          {
+            "id": 1015,
+            "pts": [
+              {
+                "x": 70,
+                "y": 40
+              },
+              {
+                "x": 80,
+                "y": 40
+              }
+            ]
+          }
+        ],
+        "junctions": []
+      }
+    ],
+    "subcircuits": [
+      {
+        "name": "HA",
+        "description": "Semisumador de 1 bit",
+        "components": [
+          {
+            "id": 2001,
+            "device": "INPUT",
+            "pos": {
+              "x": 24,
+              "y": 21
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "",
+            "unit": 0,
+            "label": "A",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 2002,
+            "device": "INPUT",
+            "pos": {
+              "x": 24,
+              "y": 33
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "",
+            "unit": 0,
+            "label": "B",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 2003,
+            "device": "7486.IEC",
+            "pos": {
+              "x": 42,
+              "y": 20
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "U1:A",
+            "unit": 0,
+            "label": "",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 2004,
+            "device": "7408.IEC",
+            "pos": {
+              "x": 42,
+              "y": 30
+            },
+            "rot": 0,
+            "mirror": false,
+            "reference": "U2:A",
+            "unit": 0,
+            "label": "",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 2005,
+            "device": "OUTPUT",
+            "pos": {
+              "x": 63,
+              "y": 22
+            },
+            "rot": 0,
+            "mirror": true,
+            "reference": "",
+            "unit": 0,
+            "label": "S",
+            "state": false,
+            "period": 1.0
+          },
+          {
+            "id": 2006,
+            "device": "OUTPUT",
+            "pos": {
+              "x": 63,
+              "y": 32
+            },
+            "rot": 0,
+            "mirror": true,
+            "reference": "",
+            "unit": 0,
+            "label": "C",
+            "state": false,
+            "period": 1.0
+          }
+        ],
+        "wires": [
+          {
+            "id": 2007,
+            "pts": [
+              {
+                "x": 27,
+                "y": 21
+              },
+              {
+                "x": 42,
+                "y": 21
+              }
+            ]
+          },
+          {
+            "id": 2008,
+            "pts": [
+              {
+                "x": 39,
+                "y": 21
+              },
+              {
+                "x": 39,
+                "y": 31
+              },
+              {
+                "x": 42,
+                "y": 31
+              }
+            ]
+          },
+          {
+            "id": 2009,
+            "pts": [
+              {
+                "x": 27,
+                "y": 33
+              },
+              {
+                "x": 42,
+                "y": 33
+              }
+            ]
+          },
+          {
+            "id": 2010,
+            "pts": [
+              {
+                "x": 39,
+                "y": 33
+              },
+              {
+                "x": 39,
+                "y": 32
+              },
+              {
+                "x": 40,
+                "y": 32
+              },
+              {
+                "x": 40,
+                "y": 23
+              },
+              {
+                "x": 42,
+                "y": 23
+              }
+            ]
+          },
+          {
+            "id": 2011,
+            "pts": [
+              {
+                "x": 50,
+                "y": 22
+              },
+              {
+                "x": 60,
+                "y": 22
+              }
+            ]
+          },
+          {
+            "id": 2012,
+            "pts": [
+              {
+                "x": 50,
+                "y": 32
+              },
+              {
+                "x": 60,
+                "y": 32
+              }
+            ]
+          }
+        ],
+        "junctions": []
+      }
+    ],
+    "next_id": 3000
+  }
+}
